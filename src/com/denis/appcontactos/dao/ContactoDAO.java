@@ -5,7 +5,7 @@ package com.denis.appcontactos.dao;
  * @author denis
  */
 import com.denis.appcontactos.conexion.ConexionBaseDatos;
-import com.miproyecto.contactos.model.Contacto;
+import com.denis.appcontactos.modelo.Contacto;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;

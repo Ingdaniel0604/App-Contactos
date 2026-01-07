@@ -5,8 +5,9 @@ package com.denis.appcontactos.vista;
  * @author denis
  */
 
+
 import com.denis.appcontactos.dao.ContactoDAO;
-import com.miproyecto.contactos.model.Contacto;
+import com.denis.appcontactos.modelo.Contacto;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
